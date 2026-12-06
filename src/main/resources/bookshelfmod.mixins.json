@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.r0otUser11.bookshelfmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BookshelfLightMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

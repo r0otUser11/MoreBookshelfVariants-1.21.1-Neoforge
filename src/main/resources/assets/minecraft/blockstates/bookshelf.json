@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "variant=0": { "model": "minecraft:block/bookshelf" },
+    "variant=1": { "model": "bookshelfmod:block/bookshelf_1" },
+    "variant=2": { "model": "bookshelfmod:block/bookshelf_2" },
+    "variant=3": { "model": "bookshelfmod:block/bookshelf_3" },
+    "variant=4": { "model": "bookshelfmod:block/bookshelf_4" },
+    "variant=5": { "model": "bookshelfmod:block/bookshelf_5" },
+    "variant=6": { "model": "bookshelfmod:block/bookshelf_6" },
+    "variant=7": { "model": "bookshelfmod:block/bookshelf_7" },
+    "variant=8": { "model": "bookshelfmod:block/bookshelf_8" },
+    "variant=9": { "model": "bookshelfmod:block/bookshelf_9" }
+  }
+}
