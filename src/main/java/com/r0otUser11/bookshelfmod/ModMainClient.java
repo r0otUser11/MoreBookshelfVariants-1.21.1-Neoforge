@@ -9,7 +9,5 @@ import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 public class ModMainClient {
 
     @SubscribeEvent
-    static void onClientSetup(FMLClientSetupEvent event) {
-        // ваш код
-    }
+    static void onClientSetup(FMLClientSetupEvent event) {}
 }
